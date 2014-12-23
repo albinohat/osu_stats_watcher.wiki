@@ -101,7 +101,7 @@ Adding real-time stats to a livestream using OBS is as simple as ①, ②, ⑨! 
 
 I put together a super quick tutorial for adding the text to your stream in OBS using my current OBS scene.
 
-**Adding a text source in OBS**  
+**Adding a text source in OBS (Repeat this process for the diff files as well)**  
 <img src="http://puu.sh/dGJIB.jpg"/>
 
 **Selecting the text file for the source**  
