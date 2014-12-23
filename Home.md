@@ -70,9 +70,9 @@ osu! Player Stats Watcher uses a JSON-formatted configuration file to modify its
 All configuration file entries are required. osu! Player Stat Watcher will not run if there are missing or invalid attributes in the configuration file. 
 
 'api_key' - An alpha-numeric string given to developers to authenticate their identities when using the osu! API. NEVER give this to anyone. When using this code or the [osu!api](https://github.com/peppy/osu-api/wiki) directly, avoid putting your API Key directly in your code. You can request an API key for your osu! account [here](https://osu.ppy.sh/p/api).  
-'username' - The username you wish to look up stats for.  
-'save_dir' - the directory where you will wish to save the output text files.  
-'stats_refresh' - How often the osu!api should be queried for player stats.  
+`username` - The username you wish to look up stats for.  
+`save_dir` - the directory where you will wish to save the output text files.  
+`stats_refresh` - How often the osu!api should be queried for player stats.  
 `stats_file`    - The file in which to store player stats.  
 `diff_refresh`  - How long to keep changes in stats (+/- In rank, pp, accuracy) before removing them from the diff files.  
 `diff_improve_file` - The file in which to store stat improvements. (+ In rank, pp, accuracy)  
