@@ -1,0 +1,64 @@
+## Table of Contents
+
+<ul type="none">
+	<li>1. <a href="#1">Overview</a></li
+	<li>2. <a href="#2">Dependencies</a></li>
+	<li><ul type="none">
+		<li>2.1. <a href="#2.1">osu!apy</a></li>
+	</ul></li>
+	<li>2. <a href="#3">Configuration</a></li>
+	<li><ul type="none">
+		<li>3.1. <a href="#3.1">Example Configuration File</a></li>
+		<li>3.1. <a href="#3.1">Configuration File Attributes</a></li>
+	</ul></li>
+	<li>4. <a href="#4">Usage</a></li>
+	<li><ul type="none">
+		<li>4.1. <a href="#3.1">Syntax & Command-line Options</a></li>
+		<li>4.2. <a href="#3.1">OBS Integration</a></li>
+	</ul></li>
+</ul>
+
+## <a name="1"></a> 1. Overview
+
+osu! Player Stats Watcher makes calls to the osu!api using osu!apy in order to write player stats to text files. The stats can then be displayed on a livestream using Open Broadcaster Software (OBS) or XSplit.
+
+## <a name="2"></a> 2. Dependencies
+
+If you are running the script rather than the bundled executable, you will need the following module.
+
+### <a name="2.1"></a> 2.1. osu!apy
+
+Full documentation is in the [wiki](https://github.com/albinohat/osu-apy/wiki).
+
+## <a name="3"></a> 3. Configuration
+
+osu! Player Stats Watcher uses a JSON-formatted configuration file to modify its behavior and output.
+
+### <a name="3.1"></a> 3.1. Example Configuration File
+
+    {
+        "api_key": "0000000000000000000000000000000000000000",
+        "username": "albinohat",
+        "save_dir": "D:/foo/bar",
+        "stats_refresh": 10,
+        "stats_file": "osu_stats.txt",
+        "diff_refresh": 10,
+        "diff_improve_file": "improve.txt",
+        "diff_degrade_file": "degrade_red.txt"
+    }
+
+### <a name="3.2"></a> 3.2. Configuration File Attributes
+
+All configuration file entries are required. osu! Player Stat Watcher will not run if there are missing or invalid attributes in the configuration file. 
+
+'api_key' - An alpha-numeric string given to developers to authenticate their identities when using the osu! API. NEVER give this to anyone. When using this code or the osu!api directly, avoid putting your API Key directly in your code. You can request an API key for your osu! account [here](https://osu.ppy.sh/p/api).  
+'username' - The username you wish to look up stats for.  
+'save_dir' - the directory where you will wish to save the output text files.  
+'stats_refresh' - How often the osu!api should be queried for player stats.  
+`stats_file`    - The file in which to store player stats.  
+`diff_refresh`  - How long to keep changes in stats (+/- In rank, pp, accuracy) before removing them from the diff files.  
+`diff_improve_file` - The file in which to store stat improvements. (+ In rank, pp, accuracy)  
+`diff_degrade_file` - The file in which to store stat degradations. (- In rank, pp, accuracy)
+
+## <a name="4"></a> 4. Usage
+
