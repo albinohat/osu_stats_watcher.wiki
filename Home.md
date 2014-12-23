@@ -15,6 +15,9 @@
 	<li><ul type="none">
 		<li>4.1. <a href="#4.1">Syntax & Command-line Options</a></li>
 		<li>4.2. <a href="#4.2">OBS Integration</a></li>
+		<li><ul type="none">
+			<li>4.2.1. <a href="#4.2.1">OBS Picture Tutorial</a></li>
+		</ul></li>
 	</ul></li>
 </ul>
 
@@ -81,10 +84,10 @@ Adding real-time stats to a livestream using OBS is as simple as ①, ②, ⑨! 
 
 ### <a name="4.2.1"></a> 4.2.1. OBS Picture Tutorial
 
-Adding a text source in OBS.
+I put together a super quick tutorial for adding the text to your stream in OBS using my current OBS scene.
 
+**Adding a text source in OBS**  
 <img src="http://puu.sh/dGJIB.jpg"/>
 
-Selecting the text file for the source.
-
+**Selecting the text file for the source**  
 <img src="http://puu.sh/dGJZK.png"/>
