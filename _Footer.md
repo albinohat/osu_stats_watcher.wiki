@@ -1,0 +1,1 @@
+Questions or comments? Please feel free to bring them up in our [issue tracker](https://github.com/albinohat/osu_player_stats_watcher/issues)!
