@@ -13,14 +13,14 @@
 	</ul></li>
 	<li>4. <a href="#4">Usage</a></li>
 	<li><ul type="none">
-		<li>4.1. <a href="#3.1">Syntax & Command-line Options</a></li>
-		<li>4.2. <a href="#3.1">OBS Integration</a></li>
+		<li>4.1. <a href="#4.1">Syntax & Command-line Options</a></li>
+		<li>4.2. <a href="#4.2">OBS Integration</a></li>
 	</ul></li>
 </ul>
 
 ## <a name="1"></a> 1. Overview
 
-osu! Player Stats Watcher makes calls to the osu!api using osu!apy in order to write player stats to text files. The stats can then be displayed on a livestream using Open Broadcaster Software (OBS) or XSplit.
+osu! Player Stats Watcher makes calls to the osu!api using osu!apy in order to write player stats to text files. The stats can then be displayed on a livestream using Open Broadcaster Software (OBS).
 
 ## <a name="2"></a> 2. Dependencies
 
@@ -62,3 +62,29 @@ All configuration file entries are required. osu! Player Stat Watcher will not r
 
 ## <a name="4"></a> 4. Usage
 
+This section covers both how to run osu! Player Stats Watcher as well as how to integrate it with Open Broadcaster Software (OBS).
+
+### <a name="4.1"></a> 4.1. Syntax & Command-line Options
+
+    osu_player_stats_watcher [options] config_file
+
+Options  
+`-h` - Prints out this help."  
+`-s` - Prints out stat changes to STDOUT in addition to the text files.  
+`-v ` - Prints out the version you are using."  
+
+`config_file` - The JSON-formatted file containing the settings for the script.
+
+### <a name="4.2"></a> 4.2. OBS Integration
+
+Adding real-time stats to a livestream using OBS is as simple as ①, ②, ⑨! All you need to do after running osu! Player Stats Watcher is add text to your osu! scene in OBS and select the output text files as the text sources.
+
+### <a name="4.2.1"></a> 4.2.1. OBS Picture Tutorial
+
+Adding a text source in OBS.
+
+<img src="http://puu.sh/dGJIB.jpg"/>
+
+Selecting the text file for the source.
+
+<img src="http://puu.sh/dGJZK.png"/>
