@@ -1,7 +1,14 @@
 ## Table of Contents
 
 <ul type="none">
-	<li>1. <a href="#1">Overview</a></li
+	<li>1. <a href="#1">Overview</a></li>
+	<li><ul type="none">
+		<li>1.1. <a href="#1.1">Download Links</a></li>
+		<li><ul type="none">
+			<li>1.1.1. <a href="#1.1.1">Python Script</a></li>
+			<li>1.1.2. <a href="#1.1.2">Standalone Executable</a></li>
+		</ul></li>
+	</ul></li>
 	<li>2. <a href="#2">Dependencies</a></li>
 	<li><ul type="none">
 		<li>2.1. <a href="#2.1">osu!apy</a></li>
@@ -23,11 +30,19 @@
 
 ## <a name="1"></a> 1. Overview
 
-osu! Player Stats Watcher makes calls to the osu!api using osu!apy in order to write player stats to text files. The stats can then be displayed on a livestream using Open Broadcaster Software (OBS).
+osu! Player Stats Watcher makes calls to the [osu!api](https://github.com/peppy/osu-api/wiki) using <a href="#2.1">osu!apy</a> in order to write player stats to text files. The stats can then be displayed on a livestream using Open [Broadcaster Software (OBS)](https://obsproject.com/).
+
+### <a name="1.1"></a> 1.1. Download Links
+
+This section contains download links for osu! Player Stats Watcher as both a Python script (v2.7.8) and as a standalone executable. If the download links do not work automatically, right-click and choose save-as.
+
+<a name="1.1.1"></a> Python Script **(Python and <a href="#2.1">osu-apy</a> required)** - [Download](https://github.com/albinohat/osu_player_stats_watcher/blob/master/src/osu_player_stats_watcher.py?raw=true) 
+
+<a name="1.1.2"></a> Standalone Executable (Windows) - [Download](https://github.com/albinohat/osu_player_stats_watcher/blob/master/bin/osu_player_stats_watcher.exe?raw=true)
 
 ## <a name="2"></a> 2. Dependencies
 
-If you are running the script rather than the bundled executable, you will need the following module.
+If you are running the Python script rather than the bundled executable, you will need the following module.
 
 ### <a name="2.1"></a> 2.1. osu!apy
 
@@ -54,7 +69,7 @@ osu! Player Stats Watcher uses a JSON-formatted configuration file to modify its
 
 All configuration file entries are required. osu! Player Stat Watcher will not run if there are missing or invalid attributes in the configuration file. 
 
-'api_key' - An alpha-numeric string given to developers to authenticate their identities when using the osu! API. NEVER give this to anyone. When using this code or the osu!api directly, avoid putting your API Key directly in your code. You can request an API key for your osu! account [here](https://osu.ppy.sh/p/api).  
+'api_key' - An alpha-numeric string given to developers to authenticate their identities when using the osu! API. NEVER give this to anyone. When using this code or the [osu!api](https://github.com/peppy/osu-api/wiki) directly, avoid putting your API Key directly in your code. You can request an API key for your osu! account [here](https://osu.ppy.sh/p/api).  
 'username' - The username you wish to look up stats for.  
 'save_dir' - the directory where you will wish to save the output text files.  
 'stats_refresh' - How often the osu!api should be queried for player stats.  
