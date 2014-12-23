@@ -87,9 +87,10 @@ This section covers both how to run osu! Player Stats Watcher as well as how to 
     osu_player_stats_watcher [options] config_file
 
 Options  
-`-h` - Prints out this help."  
-`-s` - Prints out stat changes to STDOUT in addition to the text files.  
-`-v ` - Prints out the version you are using."  
+`-h | --help` - Prints out this help."  
+`-s | --stdout` - Prints out stat changes to STDOUT in addition to the text files.  
+`-v | --version` - Prints out the version you are using."  
+`--no-diff` - Changes in stats won't be updated in separate text files. Stat-only mode."
 
 `config_file` - The JSON-formatted file containing the settings for the script.
 
