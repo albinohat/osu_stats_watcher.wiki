@@ -30,15 +30,15 @@
 
 ## <a name="1"></a> 1. Overview
 
-osu! Player Stats Watcher makes calls to the [osu!api](https://github.com/peppy/osu-api/wiki) using <a href="#2.1">osu!apy</a> in order to write player stats to text files. The stats can then be displayed on a livestream using Open [Broadcaster Software (OBS)](https://obsproject.com/).
+osu! Stats Watcher makes calls to the [osu!api](https://github.com/peppy/osu-api/wiki) using <a href="#2.1">osu!apy</a> in order to write player stats to text files. The stats can then be displayed on a livestream using Open [Broadcaster Software (OBS)](https://obsproject.com/).
 
 ### <a name="1.1"></a> 1.1. Download Links
 
-This section contains download links for osu! Player Stats Watcher as both a Python script (v2.7.8) and as a standalone executable. If the download links do not work automatically, right-click and choose save-as.
+This section contains download links for osu! Stats Watcher as both a Python script (v2.7.8) and as a standalone executable. If the download links do not work automatically, right-click and choose save-as.
 
-<a name="1.1.1"></a> Python Script **(Python and <a href="#2.1">osu-apy</a> required)** - [Download](https://github.com/albinohat/osu_player_stats_watcher/blob/master/src/osu_player_stats_watcher.py?raw=true) 
+<a name="1.1.1"></a> Python Script **(Python and <a href="#2.1">osu-apy</a> required)** - [Download](https://github.com/albinohat/osu_stats_watcher/blob/master/src/osu_stats_watcher.py?raw=true) 
 
-<a name="1.1.2"></a> Standalone Executable (Windows) - [Download](https://github.com/albinohat/osu_player_stats_watcher/blob/master/bin/osu_player_stats_watcher.exe?raw=true)
+<a name="1.1.2"></a> Standalone Executable (Windows) - [Download](https://github.com/albinohat/osu_stats_watcher/blob/master/bin/osu_stats_watcher.exe?raw=true)
 
 ## <a name="2"></a> 2. Dependencies
 
@@ -50,7 +50,7 @@ Full documentation is in the [wiki](https://github.com/albinohat/osu-apy/wiki).
 
 ## <a name="3"></a> 3. Configuration
 
-osu! Player Stats Watcher uses a JSON-formatted configuration file to modify its behavior and output.
+osu! Stats Watcher uses a JSON-formatted configuration file to modify its behavior and output.
 
 ### <a name="3.1"></a> 3.1. Example Configuration File
 
@@ -67,7 +67,7 @@ osu! Player Stats Watcher uses a JSON-formatted configuration file to modify its
 
 ### <a name="3.2"></a> 3.2. Configuration File Attributes
 
-All configuration file entries are required. osu! Player Stat Watcher will not run if there are missing or invalid attributes in the configuration file. 
+All configuration file entries are required. osu! Stat Watcher will not run if there are missing or invalid attributes in the configuration file. 
 
 `api_key` - An alpha-numeric string given to developers to authenticate their identities when using the osu! API. NEVER give this to anyone. When using this code or the [osu!api](https://github.com/peppy/osu-api/wiki) directly, avoid putting your API Key directly in your code. You can request an API key for your osu! account [here](https://osu.ppy.sh/p/api).  
 `username` - The username you wish to look up stats for.  
@@ -80,11 +80,11 @@ All configuration file entries are required. osu! Player Stat Watcher will not r
 
 ## <a name="4"></a> 4. Usage
 
-This section covers both how to run osu! Player Stats Watcher as well as how to integrate it with Open Broadcaster Software (OBS).
+This section covers both how to run osu! Stats Watcher as well as how to integrate it with Open Broadcaster Software (OBS).
 
 ### <a name="4.1"></a> 4.1. Syntax & Command-line Options
 
-    osu_player_stats_watcher [options] config_file
+    osu_stats_watcher [options] config_file
 
 Options  
 `-h | --help` - Prints out this help."  
@@ -96,7 +96,7 @@ Options
 
 ### <a name="4.2"></a> 4.2. OBS Integration
 
-Adding real-time stats to a livestream using OBS is as simple as ①, ②, ⑨! All you need to do after running osu! Player Stats Watcher is add text to your osu! scene in OBS and select the output text files as the text sources.
+Adding real-time stats to a livestream using OBS is as simple as ①, ②, ⑨! All you need to do after running osu!  Stats Watcher is add text to your osu! scene in OBS and select the output text files as the text sources.
 
 ### <a name="4.2.1"></a> 4.2.1. OBS Picture Tutorial
 
