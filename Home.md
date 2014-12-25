@@ -62,7 +62,7 @@ osu! Stats Watcher uses a JSON-formatted configuration file to modify its behavi
         "stats_file": "osu_stats.txt",
         "diff_refresh": 10,
         "diff_improve_file": "improve.txt",
-        "diff_degrade_file": "degrade_red.txt"
+        "diff_degrade_file": "degrade.txt"
     }
 
 ### <a name="3.2"></a> 3.2. Configuration File Attributes
