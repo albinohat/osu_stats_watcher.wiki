@@ -61,6 +61,7 @@ osu! Stats Watcher uses a JSON-formatted configuration file to modify its behavi
         "api_key": "0000000000000000000000000000000000000000",
         "username": "albinohat",
         "save_dir": "D:/foo/bar",
+        "gametype": 0,
         "stats_refresh": 10,
         "stats_file": "osu_stats.txt",
         "diff_refresh": 10,
@@ -75,9 +76,10 @@ All configuration file entries are required. osu! Stat Watcher will not run if t
 `api_key` - An alpha-numeric string given to developers to authenticate their identities when using the osu! API. NEVER give this to anyone. When using this code or the [osu!api](https://github.com/peppy/osu-api/wiki) directly, avoid putting your API Key directly in your code. You can request an API key for your osu! account [here](https://osu.ppy.sh/p/api).  
 `username` - The username you wish to look up stats for.  
 `save_dir` - the directory where you will wish to save the output text files.  
-`stats_refresh` - How often the osu!api should be queried for player stats.  
+`gametype` - The gametype to get stats for. (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania, Default = 0)  
+`stats_refresh` - How often the osu!api should be queried for player stats. Must be >= 10.  
 `stats_file`    - The file in which to store player stats.  
-`diff_refresh`  - How long to keep changes in stats (+/- In rank, pp, accuracy) before removing them from the diff files.  
+`diff_refresh`  - How long to keep changes in stats (+/- In rank, pp, accuracy) before removing them from the diff files. Must be < stats_refresh.  
 `diff_improve_file` - The file in which to store stat improvements. (+ In rank, pp, accuracy)  
 `diff_degrade_file` - The file in which to store stat degradations. (- In rank, pp, accuracy)
 
