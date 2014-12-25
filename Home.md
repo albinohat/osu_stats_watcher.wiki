@@ -5,7 +5,7 @@
 	<li><ul type="none">
 		<li>1.1. <a href="#1.1">Download Links</a></li>
 		<li><ul type="none">
-			<li>1.1.1. <a href="#1.1.1">Python Script</a></li>
+			<li>1.1.1. <a href="#1.1.1">Python Scripts</a></li>
 			<li>1.1.2. <a href="#1.1.2">Standalone Executable</a></li>
 		</ul></li>
 	</ul></li>
@@ -36,7 +36,10 @@ osu! Stats Watcher makes calls to the [osu!api](https://github.com/peppy/osu-api
 
 This section contains download links for osu! Stats Watcher as both a Python script and as a standalone executable. If the download links do not work automatically, right-click and choose save-as.
 
-<a name="1.1.1"></a> Python Script **([Python](https://www.python.org/downloads/) and <a href="#2.1">osu!apy</a> required)** - [Download](https://github.com/albinohat/osu_stats_watcher/blob/master/src/osu_stats_watcher.py?raw=true) 
+<a name="1.1.1"></a> Python Scripts **([Python](https://www.python.org/downloads/) and <a href="#2.1">osu!apy</a> required)** 
+
+Version 2.7 - [Download](https://github.com/albinohat/osu_stats_watcher/blob/master/src/2.7/osu_stats_watcher.py?raw=true)  
+Version 3.4 - [Download](https://github.com/albinohat/osu_stats_watcher/blob/master/src/3.4/osu_stats_watcher.py?raw=true) 
 
 <a name="1.1.2"></a> Standalone Executable (Windows) - [Download](https://github.com/albinohat/osu_stats_watcher/blob/master/bin/osu_stats_watcher.exe?raw=true)
 
