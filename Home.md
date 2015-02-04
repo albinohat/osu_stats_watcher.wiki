@@ -44,6 +44,8 @@ Version 3.4 - [Download](https://github.com/albinohat/osu_stats_watcher/blob/mas
 
 <a name="1.1.2"></a> Standalone Executable (Windows) - [Download](https://github.com/albinohat/osu_stats_watcher/blob/master/bin/osu_stats_watcher.exe?raw=true)
 
+You **should not** need to ever manually download the updater scripts of executables, but they are available in the repo if needed. ;)
+
 ## <a name="2"></a> 2. Dependencies
 
 If you are running the Python script rather than the bundled executable, you will need the following module.
