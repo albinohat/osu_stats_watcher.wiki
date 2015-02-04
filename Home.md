@@ -25,6 +25,7 @@
 		<li><ul type="none">
 			<li>4.2.1. <a href="#4.2.1">OBS Picture Tutorial</a></li>
 		</ul></li>
+		<li>4.3. <a href="#4.3">osu! Stats Updater</a></li>
 	</ul></li>
 </ul>
 
@@ -93,7 +94,8 @@ This section covers both how to run osu! Stats Watcher as well as how to integra
 
 Options  
 `-h | --help` - Prints out this help."  
-`-s | --stdout` - Prints out stat changes to STDOUT in addition to the text files.  
+`-s | --stdout` - Prints out stat changes to STDOUT. 
+`-u | --update` - Checks for a new version of OSW to download."
 `-v | --version` - Prints out the version you are using."  
 `--no-diff` - Changes in stats won't be updated in separate text files. Stat-only mode."
 
@@ -112,3 +114,7 @@ I put together a super quick tutorial for adding the text to your stream in OBS 
 
 **Selecting the text file for the source**  
 <img src="http://puu.sh/dGJZK.png"/>
+
+### <a name="4.3"></a> 4.3. osu! Stats Updater
+
+As of version 0.6.1, you can update your osu! stats watcher from directly within the script itself. You can do so using the -u or --update options. This will download the updater is needed and then download a new version if one is available replacing your old copy.
