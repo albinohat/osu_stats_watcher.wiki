@@ -60,6 +60,7 @@ osu! Stats Watcher uses a JSON-formatted configuration file to modify its behavi
 
 ### <a name="3.1"></a> 3.1. Example Configuration File
 
+You can download this example configuration file [here](https://raw.githubusercontent.com/albinohat/osu_stats_watcher/master/etc/example_config.json).
     {
         "api_key": "0000000000000000000000000000000000000000",
         "username": "albinohat",
