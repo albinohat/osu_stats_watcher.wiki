@@ -97,10 +97,10 @@ This section covers both how to run osu! Stats Watcher as well as how to integra
 
 Options  
 `-h | --help` - Prints out this help."  
-`-s | --stdout` - Prints out stat changes to STDOUT. 
 `-u | --update` - Checks for a new version of OSW to download."
 `-v | --version` - Prints out the version you are using."  
 `--no-diff` - Changes in stats won't be updated in separate text files. Stat-only mode."
+`--no-stdout - Changes in stats won't be sent to STDOUT.
 
 `config_file` - The JSON-formatted file containing the settings for the script.
 
