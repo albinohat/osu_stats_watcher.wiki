@@ -101,6 +101,7 @@ Options
 `-v | --version` - Prints out the version you are using."  
 `--no-stdout - Changes in stats won't be sent to STDOUT.
 `--no-diff` - Changes in stats won't be updated in separate text files. Stat-only mode."
+`--test-diff - Writes dummy data to the diff files for OBS testing and exits."
 
 `config_file` - The JSON-formatted file containing the settings for the script.
 
