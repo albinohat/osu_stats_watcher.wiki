@@ -99,8 +99,8 @@ Options
 `-h | --help` - Prints out this help."  
 `-u | --update` - Checks for a new version of OSW to download."
 `-v | --version` - Prints out the version you are using."  
-`--no-diff` - Changes in stats won't be updated in separate text files. Stat-only mode."
 `--no-stdout - Changes in stats won't be sent to STDOUT.
+`--no-diff` - Changes in stats won't be updated in separate text files. Stat-only mode."
 
 `config_file` - The JSON-formatted file containing the settings for the script.
 
