@@ -61,16 +61,17 @@ osu! Stats Watcher uses a JSON-formatted configuration file to modify its behavi
 ### <a name="3.1"></a> 3.1. Example Configuration File
 
 You can download this example configuration file [here](https://raw.githubusercontent.com/albinohat/osu_stats_watcher/master/etc/example_config.json).
-    {
-        "api_key": "0000000000000000000000000000000000000000",
-        "username": "albinohat",
-        "save_dir": "D:/foo/bar",
-        "gametype": 0,
-        "stats_refresh": 10,
-        "stats_file": "osu_stats.txt",
-        "diff_refresh": 10,
-        "diff_improve_file": "improve.txt",
-        "diff_degrade_file": "degrade.txt"
+
+    {  
+        "api_key": "0000000000000000000000000000000000000000",  
+        "username": "albinohat",  
+        "save_dir": "D:/foo/bar",  
+        "gametype": 0,  
+        "stats_refresh": 10,  
+        "stats_file": "osu_stats.txt",  
+        "diff_refresh": 10,  
+        "diff_improve_file": "improve.txt",  
+        "diff_degrade_file": "degrade.txt"  
     }
 
 ### <a name="3.2"></a> 3.2. Configuration File Attributes
@@ -99,9 +100,9 @@ Options
 `-h | --help` - Prints out this help."  
 `-u | --update` - Checks for a new version of OSW to download."
 `-v | --version` - Prints out the version you are using."  
-`--no-stdout - Changes in stats won't be sent to STDOUT.
+`--no-stdout` - Changes in stats won't be sent to STDOUT.
 `--no-diff` - Changes in stats won't be updated in separate text files. Stat-only mode."
-`--test-diff - Writes dummy data to the diff files for OBS testing and exits."
+`--test-diff` - Writes dummy data to the diff files for OBS testing and exits."
 
 `config_file` - The JSON-formatted file containing the settings for the script.
 
